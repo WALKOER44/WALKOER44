@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170" role="img" aria-label="cartoon footer">
+  <defs>
+    <linearGradient id="fsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFF3BF"/>
+      <stop offset="0.55" stop-color="#BDEEFF"/>
+      <stop offset="1" stop-color="#79D2FF"/>
+    </linearGradient>
+    <linearGradient id="fhill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8FE27E"/>
+      <stop offset="1" stop-color="#4CB964"/>
+    </linearGradient>
+    <style>
+      .t { font-family: 'Fredoka','Baloo 2','Comic Sans MS','Chalkboard SE','Arial Rounded MT Bold',cursive; }
+      .ftxt { font-size: 42px; font-weight: 900; letter-spacing: 2px; fill: #FFF6D6; stroke: #1B1B1B; stroke-width: 11; paint-order: stroke fill; stroke-linejoin: round; }
+      @keyframes hop2 { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+      .bob2 { animation: hop2 2s ease-in-out infinite; }
+      @keyframes twinkle { 0%,100% { opacity: .2; transform: scale(.65); } 50% { opacity: 1; transform: scale(1.15); } }
+      .sp { transform-box: fill-box; transform-origin: center; animation: twinkle 1.8s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect width="1200" height="170" fill="url(#fsky)"/>
+  <g transform="translate(-100 16) scale(0.62)"><g><animateTransform attributeName="transform" type="translate" values="0 0; 1420 0" dur="52s" repeatCount="indefinite"/><path d="M 0 44 Q -6 20 20 18 Q 26 -8 56 -2 Q 76 -22 102 0 Q 132 -4 136 22 Q 158 26 150 46 Z" fill="#FFFFFF" stroke="#1B1B1B" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+  <g transform="translate(1240 34) scale(0.5)"><g><animateTransform attributeName="transform" type="translate" values="0 0; -1400 0" dur="66s" repeatCount="indefinite"/><path d="M 0 44 Q -6 20 20 18 Q 26 -8 56 -2 Q 76 -22 102 0 Q 132 -4 136 22 Q 158 26 150 46 Z" fill="#FFFFFF" stroke="#1B1B1B" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/></g></g>
+  <path d="M 0 170 L 0 132 Q 170 80 360 124 Q 520 78 700 122 Q 880 82 1040 128 Q 1130 110 1200 120 L 1200 170 Z"
+        fill="url(#fhill)" stroke="#1B1B1B" stroke-width="7" stroke-linejoin="round"/>
+  <path class="sp" style="animation-delay:0s" transform="translate(210 40) scale(0.7)" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16 Z" fill="#FFF6C9" stroke="#1B1B1B" stroke-width="4" stroke-linejoin="round"/>
+  <path class="sp" style="animation-delay:.6s" transform="translate(985 44) scale(0.8)" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16 Z" fill="#FFF6C9" stroke="#1B1B1B" stroke-width="4" stroke-linejoin="round"/>
+  <path class="sp" style="animation-delay:1s" transform="translate(760 26) scale(0.55)" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16 Z" fill="#FFF6C9" stroke="#1B1B1B" stroke-width="4" stroke-linejoin="round"/>
+  <g class="bob2">
+    <text x="600" y="84" text-anchor="middle" class="t ftxt">Thanks for stopping by!</text>
+  </g>
+  <text x="600" y="146" text-anchor="middle" class="t" font-size="18" font-weight="800" letter-spacing="4" fill="#FFFDF5" stroke="#1B1B1B" stroke-width="5" paint-order="stroke fill">WALKOER44 · KEEP IT SIMPLE, KEEP IT FUN</text>
+</svg>
