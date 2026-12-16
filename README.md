@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=24&duration=3000&pause=900&color=FF7B54&center=true&vCenter=true&width=640&lines=Network+%26+System+Administrator;Web+%26+Application+Developer;Keep+it+simple%2C+keep+it+fun!;Always+shipping+something+cool." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=24&duration=3000&pause=900&color=FF7B54&center=true&vCenter=true&width=680&lines=Network+%26+System+Administrator;Web+%26+Application+Developer;Fixie+%26+Road+Bike+Enthusiast;Keep+it+simple%2C+keep+it+fun!" alt="Typing SVG" />
   </a>
 </p>
 
@@ -13,6 +13,10 @@
   <img src="https://komarev.com/ghpvc/?username=WALKOER44&label=VISITORS&color=FF6B6B&style=for-the-badge" alt="Visitors" />
   <img src="https://img.shields.io/github/followers/WALKOER44?label=FOLLOWERS&color=4D96FF&style=for-the-badge&logo=github&logoColor=white" alt="Followers" />
   <img src="https://img.shields.io/github/stars/WALKOER44?label=STARS&color=FFB43B&style=for-the-badge&logo=github&logoColor=white" alt="Stars" />
+</p>
+
+<p align="center">
+  <a href="https://guns.lol/WALKOER"><img src="https://img.shields.io/badge/guns.lol%2FWALKOER-9B5DE5?style=for-the-badge&logoColor=white" alt="guns.lol/WALKOER" /></a>
 </p>
 
 <div align="center">
@@ -33,6 +37,10 @@
   <tr>
     <td>🧰 <b>Stack</b></td>
     <td>TypeScript · React · Python · Node.js · Three.js</td>
+  </tr>
+  <tr>
+    <td>🚲 <b>Ride</b></td>
+    <td>Fixie · Road Bike</td>
   </tr>
   <tr>
     <td>💬 <b>Motto</b></td>
@@ -70,12 +78,7 @@
 <h2 align="center">📊 Fun Stats</h2>
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=WALKOER44&show_icons=true&rank_icon=github&bg_color=FFF9EC&border_color=1B1B1B&title_color=FF6B6B&text_color=1B1B1B&icon_color=4D96FF&border_radius=22" width="49%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=WALKOER44&layout=compact&langs_count=8&bg_color=FFF9EC&border_color=1B1B1B&title_color=9B5DE5&text_color=1B1B1B&border_radius=22" width="42%" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=WALKOER44&background=FFF9EC&border=1B1B1B&stroke=1B1B1B&ring=FF6B6B&fire=FF9F43&currStreakLabel=FF6B6B&sideLabels=1B1B1B&dates=777777&sideNums=1B1B1B&currStreakNum=1B1B1B&border_radius=22" width="68%" alt="GitHub Streak" />
+  <img src="https://raw.githubusercontent.com/WALKOER44/WALKOER44/main/assets/stats.svg" width="100%" alt="Live GitHub stats card" />
 </div>
 
 <div align="center">
@@ -116,6 +119,7 @@
 <p align="center">
   <a href="https://github.com/WALKOER44?tab=repositories"><img src="https://img.shields.io/badge/GitHub-1B1B1B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="mailto:walka0r@gmail.com"><img src="https://img.shields.io/badge/Email-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://guns.lol/WALKOER"><img src="https://img.shields.io/badge/guns.lol-9B5DE5?style=for-the-badge&logoColor=white" alt="guns.lol/WALKOER" /></a>
 </p>
 
 <!-- 🎨 Cartoon animated footer (custom SVG) -->

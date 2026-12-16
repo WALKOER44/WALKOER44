@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Live GitHub stats for WALKOER44">
+  <defs>
+    <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE66D"/>
+      <stop offset="0.55" stop-color="#FFB43B"/>
+      <stop offset="1" stop-color="#FF7B54"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#DDF4FF"/>
+      <stop offset="1" stop-color="#BDEEFF"/>
+    </linearGradient>
+    <style>
+      .t { font-family: 'Fredoka','Baloo 2','Comic Sans MS','Chalkboard SE','Arial Rounded MT Bold',cursive; }
+      .title { font-size: 56px; font-weight: 900; letter-spacing: 4px; fill: url(#tg);
+                stroke: #1B1B1B; stroke-width: 12; paint-order: stroke fill; stroke-linejoin: round; }
+      .sub { font-size: 16px; font-weight: 700; letter-spacing: 1.5px; fill: #7A7267; }
+      .val { font-size: 40px; font-weight: 900; fill: #1B1B1B; }
+      .lbl { font-size: 13px; font-weight: 800; letter-spacing: 1.6px; fill: #7A7267; }
+      .bignum { font-size: 104px; font-weight: 900; fill: #1B1B1B; }
+      .biglbl { font-size: 14px; font-weight: 800; letter-spacing: 1.8px; fill: #4A4439; }
+      .lname { font-size: 21px; font-weight: 800; fill: #1B1B1B; }
+      .pct { font-size: 20px; font-weight: 800; fill: #1B1B1B; }
+      .sechead { font-size: 17px; font-weight: 800; letter-spacing: 2.5px; fill: #4A4439; }
+      @keyframes hop { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-9px); } }
+      .bob { animation: hop 2.1s ease-in-out infinite; }
+      @keyframes twinkle { 0%,100% { opacity: .2; transform: scale(.65); } 50% { opacity: 1; transform: scale(1.15); } }
+      .sp { transform-box: fill-box; transform-origin: center; animation: twinkle 1.8s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- shadow + card -->
+  <rect x="20" y="20" width="1160" height="596" rx="30" fill="#1B1B1B"/>
+  <rect x="10" y="10" width="1160" height="596" rx="30" fill="#FFF9EC" stroke="#1B1B1B" stroke-width="8"/>
+
+  <!-- title -->
+  <g class="bob">
+    <text x="60" y="82" class="t title">FUN STATS</text>
+  </g>
+  <text x="1148" y="70" text-anchor="end" class="t sub">LIVE FROM GITHUB · UPDATED 16 DEC 2026</text>
+  <path class="sp" style="animation-delay:0s" transform="translate(438 54) scale(0.8)" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16 Z" fill="#FFF6C9" stroke="#1B1B1B" stroke-width="4" stroke-linejoin="round"/>
+  <path class="sp" style="animation-delay:.6s" transform="translate(1110 100) scale(0.55)" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16 Z" fill="#FFF6C9" stroke="#1B1B1B" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- big contribution tile -->
+  <rect x="52" y="128" width="356" height="210" rx="26" fill="url(#sky)" stroke="#1B1B1B" stroke-width="7"/>
+  <text x="230" y="170" text-anchor="middle" class="t biglbl">CONTRIBUTIONS · 1 YEAR</text>
+  <text x="230" y="272" text-anchor="middle" class="t bignum">98</text>
+  <text x="230" y="306" text-anchor="middle" class="t sub">in the last 12 months</text>
+  <g transform="translate(378 150)">
+    <g class="bob">
+      <path d="M 0 -30 L 9 -10 L 31 -8 L 14 6 L 19 28 L 0 17 L -19 28 L -14 6 L -31 -8 L -9 -10 Z"
+            fill="#FFD93D" stroke="#1B1B1B" stroke-width="6" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <!-- metric tiles -->
+  <g>
+      <rect x="436" y="128" width="224" height="96" rx="22" fill="#FFFDF7" stroke="#1B1B1B" stroke-width="6"/>
+      <circle cx="630" cy="160" r="12" fill="#FF6B6B" stroke="#1B1B1B" stroke-width="4"/>
+      <text x="458" y="186" class="t val">80</text>
+      <text x="458" y="214" class="t lbl">COMMITS · 1Y</text>
+    </g>
+<g>
+      <rect x="678" y="128" width="224" height="96" rx="22" fill="#FFFDF7" stroke="#1B1B1B" stroke-width="6"/>
+      <circle cx="872" cy="160" r="12" fill="#FFC93C" stroke="#1B1B1B" stroke-width="4"/>
+      <text x="700" y="186" class="t val">6</text>
+      <text x="700" y="214" class="t lbl">STARS</text>
+    </g>
+<g>
+      <rect x="920" y="128" width="224" height="96" rx="22" fill="#FFFDF7" stroke="#1B1B1B" stroke-width="6"/>
+      <circle cx="1114" cy="160" r="12" fill="#6BCB77" stroke="#1B1B1B" stroke-width="4"/>
+      <text x="942" y="186" class="t val">17</text>
+      <text x="942" y="214" class="t lbl">PUBLIC REPOS</text>
+    </g>
+<g>
+      <rect x="436" y="242" width="224" height="96" rx="22" fill="#FFFDF7" stroke="#1B1B1B" stroke-width="6"/>
+      <circle cx="630" cy="274" r="12" fill="#4D96FF" stroke="#1B1B1B" stroke-width="4"/>
+      <text x="458" y="300" class="t val">2</text>
+      <text x="458" y="328" class="t lbl">FOLLOWERS</text>
+    </g>
+<g>
+      <rect x="678" y="242" width="224" height="96" rx="22" fill="#FFFDF7" stroke="#1B1B1B" stroke-width="6"/>
+      <circle cx="872" cy="274" r="12" fill="#9B5DE5" stroke="#1B1B1B" stroke-width="4"/>
+      <text x="700" y="300" class="t val">2d</text>
+      <text x="700" y="328" class="t lbl">CURRENT STREAK</text>
+    </g>
+<g>
+      <rect x="920" y="242" width="224" height="96" rx="22" fill="#FFFDF7" stroke="#1B1B1B" stroke-width="6"/>
+      <circle cx="1114" cy="274" r="12" fill="#FF9F43" stroke="#1B1B1B" stroke-width="4"/>
+      <text x="942" y="300" class="t val">2d</text>
+      <text x="942" y="328" class="t lbl">LONGEST STREAK</text>
+    </g>
+
+  <!-- languages -->
+  <line x1="52" y1="372" x2="1148" y2="372" stroke="#1B1B1B" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round"/>
+  <text x="62" y="392" class="t sechead">TOP LANGUAGES · BY REPO BYTES</text>
+  <g>
+      <text x="62" y="420" class="t lname">HTML</text>
+      <rect x="272" y="404" width="690" height="22" rx="11" fill="#EDE6D6" stroke="#1B1B1B" stroke-width="5"/>
+      <rect x="272" y="404" width="358" height="22" rx="11" fill="#E34C26" stroke="#1B1B1B" stroke-width="5">
+        <animate attributeName="width" from="24" to="358" dur="1.1s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      </rect>
+      <text x="984" y="421" class="t pct">52%</text>
+    </g><g>
+      <text x="62" y="458" class="t lname">JavaScript</text>
+      <rect x="272" y="442" width="690" height="22" rx="11" fill="#EDE6D6" stroke="#1B1B1B" stroke-width="5"/>
+      <rect x="272" y="442" width="197" height="22" rx="11" fill="#F1E05A" stroke="#1B1B1B" stroke-width="5">
+        <animate attributeName="width" from="24" to="197" dur="1.1s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      </rect>
+      <text x="984" y="459" class="t pct">29%</text>
+    </g><g>
+      <text x="62" y="496" class="t lname">CSS</text>
+      <rect x="272" y="480" width="690" height="22" rx="11" fill="#EDE6D6" stroke="#1B1B1B" stroke-width="5"/>
+      <rect x="272" y="480" width="104" height="22" rx="11" fill="#563D7C" stroke="#1B1B1B" stroke-width="5">
+        <animate attributeName="width" from="24" to="104" dur="1.1s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      </rect>
+      <text x="984" y="497" class="t pct">15%</text>
+    </g><g>
+      <text x="62" y="534" class="t lname">Python</text>
+      <rect x="272" y="518" width="690" height="22" rx="11" fill="#EDE6D6" stroke="#1B1B1B" stroke-width="5"/>
+      <rect x="272" y="518" width="28" height="22" rx="11" fill="#3572A5" stroke="#1B1B1B" stroke-width="5">
+        <animate attributeName="width" from="24" to="28" dur="1.1s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      </rect>
+      <text x="984" y="535" class="t pct">4.1%</text>
+    </g><g>
+      <text x="62" y="572" class="t lname">Batchfile</text>
+      <rect x="272" y="556" width="690" height="22" rx="11" fill="#EDE6D6" stroke="#1B1B1B" stroke-width="5"/>
+      <rect x="272" y="556" width="14" height="22" rx="11" fill="#C1F12E" stroke="#1B1B1B" stroke-width="5">
+        <animate attributeName="width" from="24" to="14" dur="1.1s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
+      </rect>
+      <text x="984" y="573" class="t pct">0.1%</text>
+    </g>
+
+  <!-- footer note -->
+  <text x="600" y="600" text-anchor="middle" class="t sub" font-size="13">real data pulled from the GitHub API · no hand-typed numbers</text>
+</svg>
