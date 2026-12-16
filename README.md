@@ -5,18 +5,18 @@
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=24&duration=3000&pause=900&color=FF7B54&center=true&vCenter=true&width=680&lines=Network+%26+System+Administrator;Web+%26+Application+Developer;Fixie+%26+Road+Bike+Enthusiast;Keep+it+simple%2C+keep+it+fun!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=24&duration=3000&pause=900&color=D97B66&center=true&vCenter=true&width=680&lines=Network+%26+System+Administrator;Web+%26+Application+Developer;Fixie+%26+Road+Bike+Enthusiast;Keep+it+simple%2C+keep+it+fun!" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=WALKOER44&label=VISITORS&color=FF6B6B&style=for-the-badge" alt="Visitors" />
-  <img src="https://img.shields.io/github/followers/WALKOER44?label=FOLLOWERS&color=4D96FF&style=for-the-badge&logo=github&logoColor=white" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/WALKOER44?label=STARS&color=FFB43B&style=for-the-badge&logo=github&logoColor=white" alt="Stars" />
+  <img src="https://komarev.com/ghpvc/?username=WALKOER44&label=VISITORS&color=D97B66&style=for-the-badge" alt="Visitors" />
+  <img src="https://img.shields.io/github/followers/WALKOER44?label=FOLLOWERS&color=8FB3C9&style=for-the-badge&logo=github&logoColor=white" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/WALKOER44?label=STARS&color=E9C97E&style=for-the-badge&logo=github&logoColor=white" alt="Stars" />
 </p>
 
 <p align="center">
-  <a href="https://guns.lol/WALKOER"><img src="https://img.shields.io/badge/guns.lol%2FWALKOER-9B5DE5?style=for-the-badge&logoColor=white" alt="guns.lol/WALKOER" /></a>
+  <a href="https://guns.lol/WALKOER"><img src="https://img.shields.io/badge/guns.lol%2FWALKOER-B08D9B?style=for-the-badge&logoColor=white" alt="guns.lol/WALKOER" /></a>
 </p>
 
 <div align="center">
@@ -55,20 +55,20 @@
 <h2 align="center">🧰 My Toy Box</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-FF6B6B?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-4D96FF?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-FFD93D?style=for-the-badge&logo=javascript&logoColor=1B1B1B" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=1B1B1B" alt="React" />
-  <img src="https://img.shields.io/badge/Three.js-1B1B1B?style=for-the-badge&logo=three.js&logoColor=white" alt="Three.js" />
+  <img src="https://img.shields.io/badge/HTML5-D97B66?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-8FB3C9?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-E9C97E?style=for-the-badge&logo=javascript&logoColor=2B2B2B" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-8FB3C9?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-C9DCE4?style=for-the-badge&logo=react&logoColor=2B2B2B" alt="React" />
+  <img src="https://img.shields.io/badge/Three.js-2B2B2B?style=for-the-badge&logo=three.js&logoColor=white" alt="Three.js" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Node.js-6BCB77?style=for-the-badge&logo=nodedotjs&logoColor=1B1B1B" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Linux-FFC93C?style=for-the-badge&logo=linux&logoColor=1B1B1B" alt="Linux" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/Networking-9B5DE5?style=for-the-badge&logo=cisco&logoColor=white" alt="Networking" />
+  <img src="https://img.shields.io/badge/Node.js-9DB79B?style=for-the-badge&logo=nodedotjs&logoColor=2B2B2B" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-6B7F8C?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Linux-E9C97E?style=for-the-badge&logo=linux&logoColor=2B2B2B" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-D97B66?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Bash-9DB79B?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/Networking-B08D9B?style=for-the-badge&logo=cisco&logoColor=white" alt="Networking" />
 </p>
 
 <div align="center">
@@ -117,9 +117,9 @@
 <h2 align="center">📬 Say Hi!</h2>
 
 <p align="center">
-  <a href="https://github.com/WALKOER44?tab=repositories"><img src="https://img.shields.io/badge/GitHub-1B1B1B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:walka0r@gmail.com"><img src="https://img.shields.io/badge/Email-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://guns.lol/WALKOER"><img src="https://img.shields.io/badge/guns.lol-9B5DE5?style=for-the-badge&logoColor=white" alt="guns.lol/WALKOER" /></a>
+  <a href="https://github.com/WALKOER44?tab=repositories"><img src="https://img.shields.io/badge/GitHub-2B2B2B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:walka0r@gmail.com"><img src="https://img.shields.io/badge/Email-D97B66?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://guns.lol/WALKOER"><img src="https://img.shields.io/badge/guns.lol-B08D9B?style=for-the-badge&logoColor=white" alt="guns.lol/WALKOER" /></a>
 </p>
 
 <!-- 🎨 Cartoon animated footer (custom SVG) -->

@@ -25,7 +25,7 @@ OUT = os.environ.get("STATS_OUT") or os.path.join(
 )
 
 FONT = "'Fredoka','Baloo 2','Comic Sans MS','Chalkboard SE','Arial Rounded MT Bold',cursive"
-INK = "#1B1B1B"
+INK = "#2B2B2B"
 
 
 def req(url, data=None):
@@ -146,13 +146,13 @@ def spark(x, y, s=1.0, delay="0s"):
     return (
         f'<path class="sp" style="animation-delay:{delay}" transform="translate({x} {y}) scale({s})" '
         f'd="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16 Z" '
-        f'fill="#FFF6C9" stroke="#1B1B1B" stroke-width="4" stroke-linejoin="round"/>'
+        f'fill="#F1E3C2" stroke="#2B2B2B" stroke-width="4" stroke-linejoin="round"/>'
     )
 
 
 def tile(x, y, w, h, value, label, color):
     return f'''<g>
-      <rect x="{x}" y="{y}" width="{w}" height="{h}" rx="22" fill="#FFFDF7" stroke="{INK}" stroke-width="6"/>
+      <rect x="{x}" y="{y}" width="{w}" height="{h}" rx="22" fill="#FCF9F3" stroke="{INK}" stroke-width="6"/>
       <circle cx="{x + w - 30}" cy="{y + 32}" r="12" fill="{color}" stroke="{INK}" stroke-width="4"/>
       <text x="{x + 22}" y="{y + 58}" class="t val">{html.escape(str(value))}</text>
       <text x="{x + 22}" y="{y + 86}" class="t lbl">{html.escape(label)}</text>
@@ -161,12 +161,12 @@ def tile(x, y, w, h, value, label, color):
 
 def build(s):
     tiles = [
-        (s["commits"], "COMMITS · 1Y", "#FF6B6B"),
-        (s["stars"], "STARS", "#FFC93C"),
-        (s["repos"], "PUBLIC REPOS", "#6BCB77"),
-        (s["followers"], "FOLLOWERS", "#4D96FF"),
-        (f'{s["current_streak"]}d', "CURRENT STREAK", "#9B5DE5"),
-        (f'{s["longest_streak"]}d', "LONGEST STREAK", "#FF9F43"),
+        (s["commits"], "COMMITS · 1Y", "#D97B66"),
+        (s["stars"], "STARS", "#E9C97E"),
+        (s["repos"], "PUBLIC REPOS", "#9DB79B"),
+        (s["followers"], "FOLLOWERS", "#8FB3C9"),
+        (f'{s["current_streak"]}d', "CURRENT STREAK", "#B08D9B"),
+        (f'{s["longest_streak"]}d', "LONGEST STREAK", "#C9A27D"),
     ]
     tx0, ty0, tw, th, gap = 436, 128, 224, 96, 18
     tiles_svg = "\n".join(
@@ -180,12 +180,12 @@ def build(s):
     ry = 404
     # keep at least 1 language
     for name, pct in s["languages"] or [("HTML", 100.0)]:
-        col = LANG_COLORS.get(name, "#FF9F43")
+        col = ["#8FB3C9", "#E9C97E", "#D97B66", "#9DB79B", "#B08D9B", "#C9A27D"][len(rows) % 6]
         bw = max(14, int(max_w * pct / 100))
         pct_txt = f"{pct:.1f}%" if pct < 10 else f"{pct:.0f}%"
         rows.append(f'''<g>
       <text x="62" y="{ry + 16}" class="t lname">{html.escape(name)}</text>
-      <rect x="272" y="{ry}" width="{max_w}" height="22" rx="11" fill="#EDE6D6" stroke="{INK}" stroke-width="5"/>
+      <rect x="272" y="{ry}" width="{max_w}" height="22" rx="11" fill="#EDE6DB" stroke="{INK}" stroke-width="5"/>
       <rect x="272" y="{ry}" width="{bw}" height="22" rx="11" fill="{col}" stroke="{INK}" stroke-width="5">
         <animate attributeName="width" from="24" to="{bw}" dur="1.1s" begin="0.2s" fill="freeze" calcMode="spline" keySplines="0.2 0.8 0.2 1" keyTimes="0;1"/>
       </rect>
@@ -196,26 +196,26 @@ def build(s):
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Live GitHub stats for {LOGIN}">
   <defs>
     <linearGradient id="tg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#FFE66D"/>
-      <stop offset="0.55" stop-color="#FFB43B"/>
-      <stop offset="1" stop-color="#FF7B54"/>
+      <stop offset="0" stop-color="#E9C97E"/>
+      <stop offset="0.55" stop-color="#D9A373"/>
+      <stop offset="1" stop-color="#D97B66"/>
     </linearGradient>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#DDF4FF"/>
-      <stop offset="1" stop-color="#BDEEFF"/>
+      <stop offset="0" stop-color="#DCE9EE"/>
+      <stop offset="1" stop-color="#C9DCE4"/>
     </linearGradient>
     <style>
       .t {{ font-family: {FONT}; }}
-      .title {{ font-size: 56px; font-weight: 900; letter-spacing: 4px; fill: url(#tg);
+      .title {{ font-size: 56px; font-weight: 900; letter-spacing: 4px; fill: #D97B66;
                 stroke: {INK}; stroke-width: 12; paint-order: stroke fill; stroke-linejoin: round; }}
-      .sub {{ font-size: 16px; font-weight: 700; letter-spacing: 1.5px; fill: #7A7267; }}
+      .sub {{ font-size: 16px; font-weight: 700; letter-spacing: 1.5px; fill: #8A8175; }}
       .val {{ font-size: 40px; font-weight: 900; fill: {INK}; }}
-      .lbl {{ font-size: 13px; font-weight: 800; letter-spacing: 1.6px; fill: #7A7267; }}
+      .lbl {{ font-size: 13px; font-weight: 800; letter-spacing: 1.6px; fill: #8A8175; }}
       .bignum {{ font-size: 104px; font-weight: 900; fill: {INK}; }}
-      .biglbl {{ font-size: 14px; font-weight: 800; letter-spacing: 1.8px; fill: #4A4439; }}
+      .biglbl {{ font-size: 14px; font-weight: 800; letter-spacing: 1.8px; fill: #6B6459; }}
       .lname {{ font-size: 21px; font-weight: 800; fill: {INK}; }}
       .pct {{ font-size: 20px; font-weight: 800; fill: {INK}; }}
-      .sechead {{ font-size: 17px; font-weight: 800; letter-spacing: 2.5px; fill: #4A4439; }}
+      .sechead {{ font-size: 17px; font-weight: 800; letter-spacing: 2.5px; fill: #6B6459; }}
       @keyframes hop {{ 0%,100% {{ transform: translateY(0); }} 50% {{ transform: translateY(-9px); }} }}
       .bob {{ animation: hop 2.1s ease-in-out infinite; }}
       @keyframes twinkle {{ 0%,100% {{ opacity: .2; transform: scale(.65); }} 50% {{ opacity: 1; transform: scale(1.15); }} }}
@@ -225,7 +225,7 @@ def build(s):
 
   <!-- shadow + card -->
   <rect x="20" y="20" width="1160" height="596" rx="30" fill="{INK}"/>
-  <rect x="10" y="10" width="1160" height="596" rx="30" fill="#FFF9EC" stroke="{INK}" stroke-width="8"/>
+  <rect x="10" y="10" width="1160" height="596" rx="30" fill="#F7F3EA" stroke="{INK}" stroke-width="8"/>
 
   <!-- title -->
   <g class="bob">
@@ -243,7 +243,7 @@ def build(s):
   <g transform="translate(378 150)">
     <g class="bob">
       <path d="M 0 -30 L 9 -10 L 31 -8 L 14 6 L 19 28 L 0 17 L -19 28 L -14 6 L -31 -8 L -9 -10 Z"
-            fill="#FFD93D" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>
+            fill="#E9C97E" stroke="{INK}" stroke-width="6" stroke-linejoin="round"/>
     </g>
   </g>
 
