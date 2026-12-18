@@ -36,7 +36,7 @@
   <g class="bob">
     <text x="60" y="82" class="t title">FUN STATS</text>
   </g>
-  <text x="1148" y="70" text-anchor="end" class="t sub">LIVE FROM GITHUB · UPDATED 17 DEC 2026</text>
+  <text x="1148" y="70" text-anchor="end" class="t sub">LIVE FROM GITHUB · UPDATED 18 DEC 2026</text>
   <path class="sp" style="animation-delay:0s" transform="translate(438 54) scale(0.8)" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16 Z" fill="#F1E3C2" stroke="#2B2B2B" stroke-width="4" stroke-linejoin="round"/>
   <path class="sp" style="animation-delay:.6s" transform="translate(1110 100) scale(0.55)" d="M0 -16 Q2 -2 16 0 Q2 2 0 16 Q-2 2 -16 0 Q-2 -2 0 -16 Z" fill="#F1E3C2" stroke="#2B2B2B" stroke-width="4" stroke-linejoin="round"/>
 
@@ -80,7 +80,7 @@
 <g>
       <rect x="678" y="242" width="224" height="96" rx="22" fill="#FCF9F3" stroke="#2B2B2B" stroke-width="6"/>
       <circle cx="872" cy="274" r="12" fill="#B08D9B" stroke="#2B2B2B" stroke-width="4"/>
-      <text x="700" y="300" class="t val">2d</text>
+      <text x="700" y="300" class="t val">0d</text>
       <text x="700" y="328" class="t lbl">CURRENT STREAK</text>
     </g>
 <g>
